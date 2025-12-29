@@ -1,0 +1,13 @@
+torch
+numpy
+pandas
+ta            # <--- Ye change kiya hai (pandas_ta ki jagah)
+yfinance
+scikit-learn
+python-dotenv
+colorlog
+joblib
+fastapi
+uvicorn
+streamlit
+plotly

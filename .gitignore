@@ -1,0 +1,18 @@
+# Python junk
+__pycache__/
+*.py[cod]
+
+# Environment variables (Never upload secrets!)
+.env
+
+# Models and Data (Too heavy for Git)
+*.pth
+*.gz
+*.csv
+
+# Logs
+logs/
+
+# IDE settings
+.vscode/
+.idea/
